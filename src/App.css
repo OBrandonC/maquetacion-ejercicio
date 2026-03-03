@@ -1,0 +1,155 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-size: 16px;
+  color: black;
+  text-decoration: none;
+}
+
+.services {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  overflow: hidden;
+}
+
+.services main {
+  display: flex;
+  height: 100%;
+  width: 100%;
+}
+
+/* COMPONENTE DOS - NavBar lateral */
+.nav-bar {
+  width: 22%;
+  height: 100%;
+  background-color: #c9b8a8;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  border: 1px solid black;
+}
+
+.nav-bar .card {
+  width: 88%;
+  border: 1px solid rgb(77, 72, 72);
+}
+
+.nav-bar .card-image {
+  height: 22vh;
+}
+
+/* Área de contenido derecho */
+.content-area {
+  flex: 1;
+  background-color: #f5f0e8;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+/* COMPONENTE UNO - Header */
+.content-header {
+  background-color: #e8e0d4;
+  padding: 48px 32px;
+  text-align: center;
+  font-size: 14px;
+  font-weight: normal;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  border-bottom: 1px solid #383636;
+  border-radius: 14px;
+  
+}
+
+/* Sección de cards */
+.cards-section {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9%;
+  padding:32px;
+}
+
+/* COMPONENTE TRES - Card */
+.card {
+  background-color: #ede8df;
+  border-radius: 14px;
+  width: 44%;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  border: 1px solid black;
+}
+
+.card-image {
+  background-color: #d6cfc4;
+  height: 34vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  font-weight: normal;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #555;
+  border-bottom: 1px solid rgb(65, 62, 62);
+}
+
+.card-title {
+  background-color: white;
+  height: 34vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 13px;
+  font-weight: normal;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #333;
+}
+@media (max-width: 768px) {
+
+.cards-section {
+    order: -1;
+  }
+
+  .services {
+    height: auto;
+    min-height: 100vh;
+    overflow: auto;
+  }
+
+  .services main {
+    flex-direction: column;
+  }
+
+  .nav-bar {
+    width: 100%;
+    height: auto;
+    padding: 24px;
+  }
+
+  .nav-bar .card {
+    width: 60%;
+    border: #333 solid 1px;
+  }
+
+  .cards-section {
+    flex-direction: column;
+  }
+
+  .card {
+    width: 80%;
+  }
+}
+
+@media (max-width: 480px) {
+  .card {
+    width: 90%;
+  }
+}
